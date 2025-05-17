@@ -154,12 +154,27 @@ extern const size_t uclogic_rdesc_v2_frame_touch_strip_size;
 /* Report ID for tweaked v2 frame dial reports */
 #define UCLOGIC_RDESC_V2_FRAME_DIAL_ID 0xf9
 
+/* Report descriptor for group buttons */
+extern const __u8 uclogic_rdesc_v2_frame_gbuttons_arr[];
+extern const size_t uclogic_rdesc_v2_frame_gbuttons_size;
+
+/* Report ID for group buttons */
+#define UCLOGIC_RDESC_V2_FRAME_GBUTTONS_ID 0xfa
+
 /* Fixed report descriptor for (tweaked) v2 frame dial reports */
 extern const __u8 uclogic_rdesc_v2_frame_dial_arr[];
 extern const size_t uclogic_rdesc_v2_frame_dial_size;
 
 /* Device ID byte offset in v2 frame dial reports */
 #define UCLOGIC_RDESC_V2_FRAME_DIAL_DEV_ID_BYTE	0x4
+
+/* Report ID for tweaked UGEE v2 battery reports */
+#define UCLOGIC_RDESC_UGEE_V2_BATTERY_ID 0xba
+
+/* Magic data expected by UGEEv2 devices on probe */
+extern const __u8 uclogic_ugee_v2_probe_arr[];
+extern const size_t uclogic_ugee_v2_probe_size;
+extern const int uclogic_ugee_v2_probe_endpoint;
 
 /* Fixed report descriptor template for UGEE v2 pen reports */
 extern const __u8 uclogic_rdesc_ugee_v2_pen_template_arr[];
@@ -168,6 +183,18 @@ extern const size_t uclogic_rdesc_ugee_v2_pen_template_size;
 /* Fixed report descriptor template for UGEE v2 frame reports (buttons only) */
 extern const __u8 uclogic_rdesc_ugee_v2_frame_btn_template_arr[];
 extern const size_t uclogic_rdesc_ugee_v2_frame_btn_template_size;
+
+/* Fixed report descriptor template for UGEE v2 frame reports (dial) */
+extern const __u8 uclogic_rdesc_ugee_v2_frame_dial_template_arr[];
+extern const size_t uclogic_rdesc_ugee_v2_frame_dial_template_size;
+
+/* Fixed report descriptor template for UGEE v2 frame reports (mouse) */
+extern const __u8 uclogic_rdesc_ugee_v2_frame_mouse_template_arr[];
+extern const size_t uclogic_rdesc_ugee_v2_frame_mouse_template_size;
+
+/* Fixed report descriptor template for UGEE v2 battery reports */
+extern const __u8 uclogic_rdesc_ugee_v2_battery_template_arr[];
+extern const size_t uclogic_rdesc_ugee_v2_battery_template_size;
 
 /* Fixed report descriptor for Ugee EX07 frame */
 extern const __u8 uclogic_rdesc_ugee_ex07_frame_arr[];

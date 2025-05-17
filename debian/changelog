@@ -1,3 +1,27 @@
+digimend-dkms (13) unstable; urgency=low
+
+  * Expose the firmware name to as uniq ID for user space
+  * Support HUION devices with up to 20 buttons
+  * Use Rx and Ry for touch strips so they work with libinput
+  * Add support for HUION pid 0x006F
+  * Add support for pid 0x0064: Gaomon 1060 Pro, Gaomon M6, HUION KD200
+    and HUION KD100 among others
+  * Add support for HUION Inspiroy 2 M, with VID:PID 256c:0067
+  * Add support for HUION Inspiroy 2 L, with VID:PID 256c:0068
+
+ -- José Expósito <jose.exposito89@gmail.com>  Thu, 02 May 2024 20:02:56 +0100
+
+digimend-dkms (12) unstable; urgency=low
+
+  * Add support for XP-PEN Deco Pro S, with VID:PID 28bd:0909
+  * Add support for Parblo A610 PRO, with VID:PID 28bd:1903
+  * Add support for XP-PEN Deco LW, with VID:PID 28bd:0935
+  * Add support for XP-PEN Deco 01 V2, with VID:PID 28bd:0905
+  * Add support for XP-PEN Deco Pro SW, with VID:PID 28bd:0933
+  * Add support for XP-PEN Deco Pro MW, with VID:PID 28bd:0934
+
+ -- José Expósito <jose.exposito89@gmail.com>  Sat, 24 Feb 2024 12:04:41 +0100
+
 digimend-dkms (11) unstable; urgency=low
 
   * Fix uninstallation with newer DKMS versions.
